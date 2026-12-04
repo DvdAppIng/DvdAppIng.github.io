@@ -5,7 +5,7 @@
         <Genere>Italiane</Genere>
         <Genere>Straniere</Genere>
         <Genere>Cartoni</Genere>
-		<Genere>RockAndRoll</Genere>
+        <Genere>RockAndRoll</Genere>
     </Generi>
     <Canzoni>
         <Canzone Numero="1" Titolo="L'isola che non c'è" Genere="Italiane">
@@ -3685,16 +3685,16 @@ Sarà solo per averti ancora
 
     DO                       
     E se fosse nostro questo 
-	RE
-	maledetto posto
+    RE
+    maledetto posto
         SOL
     Ruberei il tramonto
         RE/FA#        MIm
     Per mettertelo al polso
     DO                     
     E se fuori piove se le 
-	RE
-	strade sono vuote
+    RE
+    strade sono vuote
        SOL RE/FA# MIm
     Ci sarò... ricordati
     
@@ -3705,9 +3705,9 @@ Rit:
     Prima di addormentarti
                        SOL       
     E quando ti spoglierò 
-	        RE/FA#        MIm
-	ricorderò di accarezzarti 
-        LAm7                 RE
+            RE/FA#        MIm
+    ricorderò di accarezzarti 
+        LAm                  RE
     Quando farà paura essere grandi
       SOL          MIm           SIm  RE
     E penserai che Dio ha creato Lei
@@ -3724,10 +3724,10 @@ Tu lo sai che quando il mare si aprirà
 Sarà solo per averti ancora
 
     E se è l'ultima volta 
-	andrei oltre ogni colonna
+    andrei oltre ogni colonna
     Che divide il mondo che ci mise contro
     E se non ritorno 
-	se fosse l'ultimo giorno
+    se fosse l'ultimo giorno
     Ci sarò... ricordati
 
 Rit.
@@ -5703,7 +5703,7 @@ Rit:
     So why worry now
     SOL  LA    RE SOL LA
     Why worry now
-	
+    
 RE SOL LA
 RE SOL LA
 RE SOL LA
@@ -5738,15 +5738,15 @@ Rit:
     I was born to love you
          LAm          LAm        
     With every single beat 
-	      RE
-	of my heart
+          RE
+    of my heart
          SOL   SIm          
     Yes, I was born to take 
-	DO
-	care of you (honey)
+    DO
+    care of you (honey)
     LAm          RE        SOL
     Every single day of my life
-	
+    
             SOL
 You are the one for me
 I am the man for you
@@ -6433,7 +6433,7 @@ Rit.
 
             </Testo>
         </Canzone>
-		<Canzone Numero="" Titolo="" Genere="Cartoni">
+        <Canzone Numero="" Titolo="" Genere="Cartoni">
             <Testo>
 
             </Testo>
@@ -6501,22 +6501,22 @@ Rit.
          <Canzone Numero="301" Titolo="In the sun" Genere="RockAndRoll">
             <Testo>
 Rit:
-	Do						Fa
+    Do                      Fa
     I wanna sit here in the sun
-	Sol                         Do
+    Sol                         Do
     In my Hand just an ice cold Beer
-	Do                 Fa
+    Do                 Fa
     Nothing left to be done
-	Sol                          Do
+    Sol                          Do
     Everything seems so nice and clear
 
-				  Fa   Sol
+                  Fa   Sol
     Switch off my mobilphone
-	          D0                     La-
+              D0                     La-
     The first thing I do when I come home
-	                   Fa
+                       Fa
     All that has to be done
-	Sol                   Do
+    Sol                   Do
     Is to sit here in the sun
 
 Rit.
@@ -6548,11 +6548,11 @@ Fa Sol Do La- Fa Sol Do La- (2 volte)
 Bridge
                     La
     People hear me, Life is so fast
-	Do             La
+    Do             La
     Everyday could be the last
-	  Do          La
+      Do          La
     Believe me, I tell you the truth
-	Do       Fa               Sol         
+    Do       Fa               Sol         
     Just do, what is good for you.
 
 Never be a fool

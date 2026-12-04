@@ -3669,11 +3669,11 @@ Rit.
         <Canzone Numero="52" Titolo="Comuni immortali" Genere="Italiane">
             <Testo>
 SOL (4 volte)
-  SOL                   MIm7
+  SOL                   MIm10
 E ciao aspetterei cento vite
-     LAm7  SOL                RE
+     LAm   SOL                RE
 Come stai? saprei persino morire
-  SOL       RE/FA#         MIm7
+  SOL       RE/FA#         MIm
 E ruberò la luna a sta città
      DO        RE          SOL
 Sarà solo per averti ancora
@@ -3683,15 +3683,19 @@ Resta qua non sarà mica la fine
 Ti porterò il mondo e si inginocchierà
 Sarà solo per averti ancora
 
-    DO                       RE
-    E se fosse nostro questo maledetto posto
+    DO                       
+    E se fosse nostro questo 
+	RE
+	maledetto posto
         SOL
     Ruberei il tramonto
-        RE/FA#        MIm7
+        RE/FA#        MIm
     Per mettertelo al polso
-    DO                     RE
-    E se fuori piove se le strade sono vuote
-       SOL RE/FA# MIm7
+    DO                     
+    E se fuori piove se le 
+	RE
+	strade sono vuote
+       SOL RE/FA# MIm
     Ci sarò... ricordati
     
 Rit:    
@@ -3699,13 +3703,15 @@ Rit:
     Quando ti sveglierai
       DO             RE
     Prima di addormentarti
-                       SOL       RE/FA#        MIm7
-    E quando ti spoglierò ricorderò di accarezzarti 
+                       SOL       
+    E quando ti spoglierò 
+	        RE/FA#        MIm
+	ricorderò di accarezzarti 
         LAm7                 RE
     Quando farà paura essere grandi
-      SOL          MIm7          SIm7 RE
+      SOL          MIm           SIm  RE
     E penserai che Dio ha creato Lei
-    SOL            MIm7        SIm7
+    SOL            MIm         SIm 
     Mentre un uomo sfiderà gli dei
     
         RE         SOL
@@ -3717,18 +3723,20 @@ Quello che non ho saputo mai dire
 Tu lo sai che quando il mare si aprirà
 Sarà solo per averti ancora
 
-    E se è l'ultima volta andrei oltre ogni colonna
+    E se è l'ultima volta 
+	andrei oltre ogni colonna
     Che divide il mondo che ci mise contro
-    E se non ritorno se fosse l'ultimo giorno
+    E se non ritorno 
+	se fosse l'ultimo giorno
     Ci sarò... ricordati
 
 Rit.
 
-  SOL     MIm7            SIm7 RE
+  SOL     MIm             SIm  RE
 E penserò Dio ha creato a Lei
-  SOL            MIm7        SIm
+  SOL            MIm         SIm
 Quando un giorno sfiderò gli dei
-    RE           SOL MIm7 SIm7
+    RE           SOL MIm  SIm 
 Per averti ancora... (4 volte)
     RE         SOL
 Per averti ancora
@@ -5728,10 +5736,14 @@ Comin' through
 Rit:
     SOL   SIm     DO
     I was born to love you
-         LAm          LAm        RE
-    With every single beat of my heart
-         SOL   SIm          DO
-    Yes, I was born to take care of you (honey)
+         LAm          LAm        
+    With every single beat 
+	      RE
+	of my heart
+         SOL   SIm          
+    Yes, I was born to take 
+	DO
+	care of you (honey)
     LAm          RE        SOL
     Every single day of my life
 	
